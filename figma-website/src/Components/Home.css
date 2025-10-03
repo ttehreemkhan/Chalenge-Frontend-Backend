@@ -1,0 +1,120 @@
+.hero {
+  position: relative;
+  height: 100vh; /* full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px; /* navbar ke liye offset */
+  overflow: hidden;
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  max-width: 1200px;
+  width: 90%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hero-title {
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  color: #ffdd57;
+}
+
+.hero-sub {
+  font-size: 1.3rem;
+  margin-top: 20px;
+  max-width: 700px;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+.hero-ctas {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn-primary {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #5e3bdd, #4320a0);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #4320a0, #5e3bdd);
+}
+
+.btn-secondary {
+  padding: 12px 25px;
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 70px;
+  }
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-sub {
+    font-size: 1rem;
+  }
+  .hero-inner {
+    align-items: center;
+    text-align: center;
+  }
+  .hero-ctas {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

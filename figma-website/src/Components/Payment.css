@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Tagesschrift&display=swap');
+.payment-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #322c9f, #23223c);
+  color: #fff;
+  font-family: "Tagesschrift", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.payment-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.payment-container h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.payment-container p {
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+  color: #d1d5db;
+}
+
+/* Cards */
+.plans-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.plan-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 40px 30px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+.plan-card h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.plan-card .price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #facc15;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.plan-card ul li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #d1d5db;
+}
+
+.plan-btn {
+  padding: 12px 30px;
+  background-color: #facc15;
+  color: #0b0585;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.plan-btn:hover {
+  background-color: #eab308;
+  color: #fff;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .plans-grid {
+    flex-direction: row;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .plan-card {
+    padding: 30px 20px;
+  }
+}

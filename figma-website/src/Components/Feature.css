@@ -1,0 +1,127 @@
+/* Feature.css */
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Tagesschrift&display=swap");
+.feature-section {
+  padding: 80px 20px;
+  background-image: url("../assets/figma1.png"); /* yahan apni image ka path dalen */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #0b0585c1;
+  /* opacity: 3; */
+  color: rgb(255, 249, 249);
+  font-family: "Tagesschrift", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  width: 100%;
+  height: 103vh;
+}
+
+.feature-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.feature-text {
+  flex: 1;
+  min-width: 300px;
+  margin-right: 40px;
+}
+
+.feature-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.feature-text p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.feature-btn {
+  padding: 12px 30px;
+  background-color: #4f46e5;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.feature-btn:hover {
+  background-color: #3730a3;
+}
+/* Cards section - single horizontal line with responsive scroll */
+.cards-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 50px auto 0;
+  flex-wrap: nowrap; /* no wrap, single line */
+  overflow-x: auto; /* horizontal scroll */
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  justify-content: flex-start;
+}
+
+.cards-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.cards-container::-webkit-scrollbar-thumb {
+  background-color: #4f46e5;
+  border-radius: 4px;
+}
+
+.card {
+  color: black;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  flex: 0 0 auto; /* fixed width for horizontal scroll */
+  width: 300px; /* default width */
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive adjustments for tablets */
+@media (max-width: 992px) {
+  .cards-container {
+    gap: 20px;
+  }
+  .card {
+    width: 250px;
+  }
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 600px) {
+  .cards-container {
+    gap: 15px;
+  }
+  .card {
+    width: 200px;
+    padding: 15px;
+  }
+  .card img {
+    width: 50px;
+    height: 50px;
+  }
+  .card h3 {
+    font-size: 1.2rem;
+  }
+  .card p {
+    font-size: 0.85rem;
+  }
+}
